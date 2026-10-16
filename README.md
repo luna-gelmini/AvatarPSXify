@@ -27,7 +27,11 @@ reduction, atlasing, material conversion and animation fixes.
 
 1. Open **Tools > PS1-ify** and pick the avatar.
 2. Set the triangle target (19k by default, Quest's Poor limit is 20k) and the facet strength.
-3. Press **Build**. You get `<Name>_PS1` for Quest and `<Name>_PS1_PC` for PC. Upload both to the
+3. Optionally pick hidden meshes to leave out. Meshes that are switched off by default (eye
+   variants, alternate outfits) still count toward the triangle total, so leaving some out is often
+   what gets an avatar under the target. A toggle that switches to a left-out mesh then shows
+   nothing on the PS1 version.
+4. Press **Build**. You get `<Name>_PS1` for Quest and `<Name>_PS1_PC` for PC. Upload both to the
    same blueprint ID.
 
 To change individual choices (which PhysBones stay, which materials become what), set them in
