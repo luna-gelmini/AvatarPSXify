@@ -84,7 +84,7 @@ namespace PS1ify
             {
                 quest = QuestBuilder.Build(plan);
                 EditorUtility.DisplayProgressBar("PS1-ify", "Baking facets and dithering textures", 0.9f);
-                var folder = "Assets/QuestKit/Generated/" + QuestBuilder.Safe(avatar.name);
+                var folder = QuestBuilder.FolderFor(quest.name);
                 var pcMats = PSX.Apply(quest, folder, facetStrength);
                 MakePcTwin(quest, pcMats);
                 AssetDatabase.SaveAssets();
