@@ -1,4 +1,6 @@
-# ps1ify
+# AvatarPSXify
+
+![AvatarPSXify](Documentation~/header.png)
 
 Turns a VRChat avatar into a cute PS1-style one: chunky low-poly shapes, flat-shaded facets and
 small dithered, pixel-crisp textures. It builds a Quest copy and a PC copy and never changes the
