@@ -55,3 +55,7 @@ questkit's **Quest Planner** on the same avatar first; ps1ify keeps them.
 ## License
 
 MIT
+
+## Support
+
+If this tool helps you, you can support me on [Ko-fi](https://ko-fi.com/luna_wolf).
